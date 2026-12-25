@@ -1,14 +1,17 @@
-#Carnet de notes
+# Carnet de notes
 
-##Description:
+## Description
 Ce programme python permet de calculer les notes des élèves d'une classe et de montrer la moyenne générale de la classe tout en montrant qui est admis et qui est recalé
 
-##Comment le lancer:
+## Comment le lancer
 Exécuter cette commande dans le terminal:
-```python carnet.py```
+```
+python carnet.py
+```
 
-##Exemple:
-```PS C:\File_IO\carnet-notes> python carnet.py
+## Exemple
+```
+PS C:\File_IO\carnet-notes> python carnet.py
 1.Ajouter
 2.Afficher
 3.Moyenne
@@ -49,7 +52,8 @@ la moyenne est : 11.666666666666666
 3.Moyenne
 4.Quitter
 entrez votre choix : 4
-Au revoir```
+Au revoir
+```
 
-##Limite :
+## Limite
 les élèves ne sont pas sauvegardés quand on quitte le programme.
